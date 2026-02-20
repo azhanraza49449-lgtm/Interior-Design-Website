@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Interior Studio</title>
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<!-- AOS Animation Library -->
+<link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header id="home">
+    <nav>
+        <div class="logo">Interior<span>Studio</span></div>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#gallery">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <div class="hero">
+        <h1 data-aos="fade-up">Designing Spaces That Inspire</h1>
+        <p data-aos="fade-up" data-aos-delay="200">
+            Luxury interiors crafted with elegance and creativity.
+        </p>
+        <a href="#gallery" class="btn" data-aos="fade-up" data-aos-delay="400">
+            View Projects
+        </a>
+    </div>
+</header>
+
+<section id="about" class="about">
+    <div class="about-img" data-aos="fade-right">
+        <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85" alt="">
+    </div>
+    <div class="about-text" data-aos="fade-left">
+        <h2>About Us</h2>
+        <p>
+            We transform ordinary spaces into extraordinary environments.
+            Our passion is blending aesthetics with functionality.
+        </p>
+        <a href="#" class="btn">Learn More</a>
+    </div>
+</section>
+
+<section id="services" class="services">
+    <h2 data-aos="fade-up">Our Services</h2>
+    <div class="service-box">
+        <div class="card" data-aos="zoom-in">
+            <h3>Living Room</h3>
+            <p>Elegant and modern living space design.</p>
+        </div>
+        <div class="card" data-aos="zoom-in" data-aos-delay="200">
+            <h3>Kitchen</h3>
+            <p>Functional yet stylish layouts.</p>
+        </div>
+        <div class="card" data-aos="zoom-in" data-aos-delay="400">
+            <h3>Bedroom</h3>
+            <p>Comfort meets aesthetic beauty.</p>
+        </div>
+    </div>
+</section>
+
+<section id="gallery" class="gallery">
+    <h2 data-aos="fade-up">Our Projects</h2>
+    <div class="gallery-grid">
+        <img src="https://images.unsplash.com/photo-1493809842364-78817add7ffb" data-aos="fade-up">
+        <img src="https://images.unsplash.com/photo-1484154218962-a197022b5858" data-aos="fade-up" data-aos-delay="200">
+        <img src="https://images.unsplash.com/photo-1502005229762-cf1b2da7c5d6" data-aos="fade-up" data-aos-delay="400">
+    </div>
+</section>
+
+<section id="contact" class="contact">
+    <h2 data-aos="fade-up">Contact Us</h2>
+    <form data-aos="fade-up" data-aos-delay="200">
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea placeholder="Your Message" required></textarea>
+        <button type="submit">Send Message</button>
+    </form>
+</section>
+
+<footer>
+    <p>© 2026 InteriorStudio | Designed with ❤️</p>
+</footer>
+
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script>
+AOS.init({
+    duration: 1000,
+    once: true
+});
+</script>
+
+</body>
+</html>
